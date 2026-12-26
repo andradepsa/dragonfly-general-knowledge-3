@@ -1,12 +1,13 @@
 {
   "project": "Dragonfly General Knowledge",
   "discipline": "General Knowledge",
+  "disciplines": [
+    "General Knowledge"
+  ],
+  "discipline_code": "gen3",
   "volume": 3,
   "repository": "dragonfly-general-knowledge-3",
-  "previous_volume": "dragonfly-general-knowledge-2",
-  "active_until_full": "dragonfly-general-knowledge",
-  "next_volume": "dragonfly-general-knowledge-2",
-  "after_next_volume": "dragonfly-general-knowledge-3",
+  "site_base": "https://andradepsa.github.io/dragonfly-general-knowledge-3",
   "central_source": "andradepsa/dragonfly",
   "limit_bytes": 1000000000
 }
